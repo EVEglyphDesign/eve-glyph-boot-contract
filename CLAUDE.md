@@ -10,3 +10,22 @@ This repository is governed by the EVEglyphDesign Executive Boot Contract, EgD-B
 State once: "Boot contract EgD-BOOT-001 read." If the contract cannot be read, stop and name the blocker. Do not answer from general knowledge instead.
 
 <!-- end EgD harness pointer -->
+
+## Checkpoint before compaction or hand-off — EgD-BOOT-018
+
+This file is re-read after `/compact`; keep durable rules here, not in chat.
+
+Before `/compact`, before handing work to another surface, before ending a session, and at the end
+of each resolved stage, write and push a checkpoint (`HANDOFF.md` or
+`registry/HANDOFF-<date>-<topic>.md`) in exactly three blocks:
+
+1. **Where we are** — objective in one line; operator decisions verbatim; what is **Not done**.
+2. **What holds it** — exact paths, commits, tags, URLs; sources by pointer, never pasted; verified
+   facts kept apart from assumptions and proposals.
+3. **What next** — the next action; the done condition; open approval gates; the lane.
+
+When you compact, keep in the summary: the objective, the operator's constraints, the three blocks
+above and the path of the latest checkpoint. Never mark an action complete without evidence.
+
+On resume: read the latest checkpoint, state objective and next action in one line, then act.
+Full text: README §22.

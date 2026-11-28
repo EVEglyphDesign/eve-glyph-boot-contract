@@ -1321,5 +1321,45 @@ lands here already anonymised:
 
 Breach = **C**, harm; recurrence = **P**.
 
+---
+
+## 22. Checkpoint before compaction or hand-off — EgD-BOOT-018
+
+Adopted 2026-11-28, on the operator's instruction to enhance the boot contract with the
+context-management finding and leave a pick-up for Claude Code. Sources, read in this order of
+authority: the operator's record first (§4), then
+[NVIDIA, *Letting Models Manage Their Own Context: Where We Stand*](https://arxiv.org/html/2611.34147v1)
+for the principle, then [Claude Code memory docs](https://code.claude.com/docs/en/memory) for how
+Claude Code actually behaves. Neither vendor outranks the repository.
+
+What the research says, in one line: a summary written at a fixed threshold loses what the task
+still needs; preserving working state deliberately does better, but how often a model does it
+varies widely by model and by prompt. So this contract does not trust any model to remember to
+checkpoint. The repository does the remembering.
+
+1. **When.** Checkpoint before `/compact`, before switching surface (Perplexity, Claude, any
+   other), before a session is closed, and at the end of each resolved stage — not only when the
+   window is full.
+2. **What — three blocks, always this shape (§11):**
+   - **Where we are:** objective in one line; decisions confirmed by the operator (verbatim where
+     he wrote them); what is **Not done**.
+   - **What holds it:** exact repository paths, commits, tags and public URLs; sources by pointer,
+     never pasted; verified facts kept apart from assumptions and proposals.
+   - **What next:** the next action; the done condition; open approval gates and the lane
+     (ECONOMY or BURN).
+3. **Where.** The checkpoint lands as a committed file — the repository's `HANDOFF.md`, or
+   `registry/HANDOFF-<date>-<topic>.md` — and is pushed before the switch (§7, §9). A checkpoint
+   that exists only in a summary is not a checkpoint.
+4. **Resume.** A fresh session reads the harness pointer, then the latest checkpoint, and states
+   the objective and next action back in one line before acting. The test of a good checkpoint:
+   a fresh session continues without asking the operator to reconstruct anything.
+5. **Durable rules live in the root instruction file**, never only in conversation. Claude Code
+   re-reads the project-root `CLAUDE.md` after `/compact`; instructions given only in chat can be
+   lost. `CLAUDE.md` is context, not enforcement: an approval boundary that must never be crossed
+   is enforced by permissions or a PreToolUse hook, not by a summary.
+
+Breach = **D** (state lost at a switch); recurrence = **P**.
+
+
 © 2026 EVEglyphDesign. All rights reserved. Controlled copy.
 *Pour le bien-être du peuple.*

@@ -292,6 +292,19 @@ Breach = **C**, harm; recurrence = **P**. Full text: README §21.
 
 ---
 
+## 2h. Checkpoint before compaction or hand-off — EgD-BOOT-018
+
+Adopted 2026-11-28. Before `/compact`, a surface switch, a session close, or the end of a stage,
+commit a checkpoint in three blocks: **Where we are** (objective, operator decisions verbatim,
+Not done) · **What holds it** (exact paths, commits, URLs; sources by pointer; facts apart from
+assumptions) · **What next** (next action, done condition, open gates, lane). It lands in
+`HANDOFF.md` or `registry/HANDOFF-<date>-<topic>.md` and is pushed before the switch. A fresh
+session reads it and states objective and next action back in one line. Durable rules go in the
+root `CLAUDE.md`, which Claude Code re-reads after `/compact`; hard limits go in permissions or
+hooks. Breach = **D**; recurrence = **P**. Full text: README §22.
+
+---
+
 ## 3. Symmetric processing
 
 Effort must be proportionate to the value of the answer and **visible to the operator**,
