@@ -29,3 +29,9 @@ above and the path of the latest checkpoint. Never mark an action complete witho
 
 On resume: read the latest checkpoint, state objective and next action in one line, then act.
 Full text: README §22.
+
+## Counts in numerals — EgD-BOOT-019
+
+Every count and quantity in numerals, 1–9 included ("1 in 19 … 1 in 9"). Words only for
+pronouns and idioms (no one, every one, one-time), ordinals and plain fractions. Scan before a
+deliverable is called done. Full text: README §23.

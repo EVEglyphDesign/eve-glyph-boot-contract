@@ -305,6 +305,16 @@ hooks. Breach = **D**; recurrence = **P**. Full text: README §22.
 
 ---
 
+## 2i. Counts and quantities in numerals — EgD-BOOT-019
+
+Adopted 2026-12-01. Every count, quantity, measure and score is written in numerals, 1–9 included
+("1 in 19 … 1 in 9", never "one in 19 … one in nine"), in headings, tables, captions, images and
+chat. Words only for pronouns and idioms (no one, every one, one-time), ordinals and plain
+fractions. Scan for spelled-out numbers before a deliverable is called done. Breach = **C**;
+recurrence = **P**. Full text: README §23.
+
+---
+
 ## 3. Symmetric processing
 
 Effort must be proportionate to the value of the answer and **visible to the operator**,

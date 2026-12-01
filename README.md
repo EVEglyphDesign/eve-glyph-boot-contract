@@ -1363,3 +1363,23 @@ Breach = **D** (state lost at a switch); recurrence = **P**.
 
 © 2026 EVEglyphDesign. All rights reserved. Controlled copy.
 *Pour le bien-être du peuple.*
+
+---
+
+## 23. Counts and quantities in numerals — EgD-BOOT-019
+
+Adopted 2026-12-01 on the operator's correction of a client deliverable (assessment heading
+"one in 19 buys, against one in nine"). Operator, verbatim: "It should be written in the numerals
+both cases. The text nine is sloppy work. Please make a correction to your harness over this."
+
+1. **Every count, quantity, measure and score is written in numerals, 1–9 included**: "1 in 19 …
+   1 in 9", "43 capabilities in 9 domains", "all 7 rooftops", "4 fiscal years", "1 of the 2 roles".
+   Headings, tables, captions, exhibit images and chat replies alike. Mixed forms in one phrase are
+   the worst case and are never acceptable.
+2. **Words stay only where the word is not a count:** pronouns and idioms (no one, every one,
+   one-time), ordinals (first, second) and plain fractions (half).
+3. **Check before called done.** Scan the deliverable for spelled-out numbers (one … twelve, the
+   tens) after removing the idioms in 2; a hit is fixed before the deliverable is shared. Reference
+   check: `audit_v2.15_checks.py` in the client repository.
+
+Breach = **C**; recurrence = **P**.
