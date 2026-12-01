@@ -35,3 +35,10 @@ Full text: README §22.
 Every count and quantity in numerals, 1–9 included ("1 in 19 … 1 in 9"). Words only for
 pronouns and idioms (no one, every one, one-time), ordinals and plain fractions. Scan before a
 deliverable is called done. Full text: README §23.
+
+## Page fill, facts, table widths – EgD-BOOT-020, 021, 022
+
+No page before the last under 60% full; no forced breaks except after the cover (README §24).
+Every claim carries its figure and source record, value in the owner's measure (net profit where
+tracked); no figure, no claim, file a hook (README §25). Table columns sized to their text, no
+column over 1.6 times its width share; use `fit_tables.py` (README §26).

@@ -315,6 +315,30 @@ recurrence = **P**. Full text: README §23.
 
 ---
 
+## 2j. No near-empty pages – EgD-BOOT-020
+
+No page before the last under 60% full (cover excepted); no forced breaks except after the cover;
+exhibits sized to sit on the page their section opens. Render and measure before called done.
+Breach = **C**; recurrence = **P**. Full text: README §24.
+
+---
+
+## 2k. Every claim carries its figure and source – EgD-BOOT-021
+
+Every claim paragraph, row and exhibit states its figure and source record. Value is stated the
+way the owner measures it (net profit per lever where the owner tracks net). No figure, no claim:
+file a research hook for Claude Code instead. Breach = **C**; recurrence = **P**. Full text: README §25.
+
+---
+
+## 2l. Table columns sized to their content – EgD-BOOT-022
+
+Column width follows its text (characters^0.6, at least 10%, longest word fits; cell widths and
+grid both set). No column over 1.6 times its width share of the text; look at the render too.
+Breach = **C**; recurrence = **P**. Full text: README §26.
+
+---
+
 ## 3. Symmetric processing
 
 Effort must be proportionate to the value of the answer and **visible to the operator**,

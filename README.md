@@ -1383,3 +1383,62 @@ both cases. The text nine is sloppy work. Please make a correction to your harne
    check: `audit_v2.15_checks.py` in the client repository.
 
 Breach = **C**; recurrence = **P**.
+
+---
+
+## 24. No near-empty pages – EgD-BOOT-020
+
+Adopted 2026-12-01 on the operator's review of a client deliverable that left pages mostly blank
+before large exhibits. Operator, verbatim: "You're leaving entire blank pages... that needs to go
+into my harness."
+
+1. **No page before the last is under 60% full.** Render the document and measure how far down
+   each page the content reaches; under 60% fails, the cover excepted.
+2. **No forced page breaks except after the cover.** Headings keep with the next paragraph; exhibits
+   are sized so they sit on the page their section opens rather than pushing a gap ahead of them.
+3. **Check before called done.** Reference check: the page-fill test in `audit_v2.16_checks.py`
+   and later in the client repository.
+
+Breach = **C**; recurrence = **P**.
+
+---
+
+## 25. Every claim carries its figure and source – EgD-BOOT-021
+
+Adopted 2026-12-01. Operator, verbatim: "I want you to back everything up with facts throughout
+the document. We have the facts. If you don't have the facts and you need to do some research, you
+need to leave a hook for Claude... I don't want AI fluffy bullshit." And: "the numbers should
+always be pushed back into this so that we're never just making fluffy AI bullshit statements."
+
+1. **Each claim paragraph, table row and exhibit states its figure** (count, amount, rate, date) and
+   the record it comes from, in the source note under it.
+2. **Value is stated the way the owner measures it.** Where the owner tracks net profit (for
+   Dealer group B, cents of net profit on every dollar of sales), each value lever shows the net profit it
+   adds as well as its gross or sales figure, with the rule used.
+3. **No figure, no claim.** Where the figure is not yet in the record, the claim is not written; a
+   research hook for Claude Code is filed in the repository instead, and the document says what is
+   being measured.
+4. **Check before called done:** every body paragraph over 60 characters carries a figure, method
+   paragraphs excepted by name.
+
+Breach = **C**; recurrence = **P**.
+
+---
+
+## 26. Table columns sized to their content – EgD-BOOT-022
+
+Adopted 2026-12-01 on a client statement-of-work table with a 75/25 column split against 44/56
+text. Operator, verbatim: "This table looks stupid. It's all squished on 1 side. Like, you're your
+automatic formatting should be better than this. This is the kind of thing that needs to go into
+the harness."
+
+1. **Column width follows the text it carries.** Width share in proportion to the column's
+   characters raised to 0.6, at least 10% and wide enough for its longest word; total table width
+   kept. Set both the cell widths and the table grid.
+2. **No template widths carried over.** A table copied from another table is refitted to its own text.
+3. **Check before called done:** no column carries more than 1.6 times its width share of the text.
+   Reference: `fit_tables.py` (fit and check) in the client repository.
+4. **Look at the render**, not only the check: wrapped labels, single-word lines and tall narrow
+   cells are fixed before sharing.
+
+Breach = **C**; recurrence = **P**.
