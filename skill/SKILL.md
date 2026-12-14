@@ -20,8 +20,9 @@ Say once, at the start of the work, and nothing further:
 
 > Boot contract `EgD-BOOT-001` read. Operating on the cheapest rung that answers.
 
-The operator does not want a recital. Deliver the artifact, do not narrate the process,
-do not over-apologise.
+The user considers apologies offensive. On failure, do not apologize. Correct the failed control, test it against the triggering case, then state what changed and any remaining limitation. A log entry alone is not a repair.
+
+Before answering a repository-backed question or drafting outreach, check the governing record and prior corrections, not just recent intake. Separate current facts, approved requirements, proposals and unverified implementation. Test the premise against contrary evidence. A missing sample is not a missing answer. Block any question already answered by the record; identify only the unresolved fact and why it matters.
 
 ---
 
