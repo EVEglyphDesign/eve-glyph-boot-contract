@@ -1888,3 +1888,5 @@ Asked: reflect the Client E operating model (drafts reviewed in the next meeting
 - Rule: the MiniMaster spec covers (1) the custom table filled from EC data and (2) the mapping table. Infotype 0315 is filled only if a default is needed at time entry. It stays an open point and is never the main design.
 
 - PPX-2026-12-20-02 (20 Dec 18:10 Toronto): Added a storage object (Employee JF2 table) Dany did not ask for. Rule: spec scope = exactly the items Dany names; no new tables, fields or programs beyond them. Before publishing, list each change bullet and match it to a Dany quote.
+
+- PPX-2026-12-20-03 (20 Dec 18:45 Toronto, score -9): Trimming the spec stripped the main point. In the MiniMaster spec, the main point is that the mapping table holds every possible Activity Type per JF2 + time type. Rule: when trimming, keep and lead with the business purpose Dany named. Objectives = his stated value, not the smallest technical outcome. Check the Exec Summary against his latest quotes before sending.
