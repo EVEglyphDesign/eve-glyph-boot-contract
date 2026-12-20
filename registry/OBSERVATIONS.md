@@ -1886,3 +1886,5 @@ Asked: reflect the Client E operating model (drafts reviewed in the next meeting
 - Failure: MiniMaster spec had an S/4 program write one Activity Type per employee on infotype 0315. One employee has several Activity Types (one per time type), so this is wrong.
 - Rule: the Activity Type is set on each transaction (time or payroll line), by reading JF2 + time type in the Activity Type mapping table.
 - Rule: the MiniMaster spec covers (1) the custom table filled from EC data and (2) the mapping table. Infotype 0315 is filled only if a default is needed at time entry. It stays an open point and is never the main design.
+
+- PPX-2026-12-20-02 (20 Dec 18:10 Toronto): Added a storage object (Employee JF2 table) Dany did not ask for. Rule: spec scope = exactly the items Dany names; no new tables, fields or programs beyond them. Before publishing, list each change bullet and match it to a Dany quote.
