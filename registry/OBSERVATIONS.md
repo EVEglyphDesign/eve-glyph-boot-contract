@@ -1881,3 +1881,8 @@ Asked: reflect the Client E operating model (drafts reviewed in the next meeting
 - Rule: a MiniMaster or master-data spec covers only the master-data change. Posting Activity Type logic belongs to INT0044 and INT0120.
 - Rule: write "MiniMaster" and "Activity Type" capitalized in every OPG output.
 - Rule: terse technical wording; tables and bullets, no prose.
+
+## PPX-2026-12-20-01 – Activity Type assigned on the master record instead of the transaction
+- Failure: MiniMaster spec had an S/4 program write one Activity Type per employee on infotype 0315. One employee has several Activity Types (one per time type), so this is wrong.
+- Rule: the Activity Type is set on each transaction (time or payroll line), by reading JF2 + time type in the Activity Type mapping table.
+- Rule: the MiniMaster spec covers (1) the custom table filled from EC data and (2) the mapping table. Infotype 0315 is filled only if a default is needed at time entry. It stays an open point and is never the main design.
