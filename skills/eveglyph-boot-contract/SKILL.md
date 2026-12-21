@@ -131,6 +131,7 @@ burn rate and whether the day is already over the declared control of 5,000 cred
   mute `#6b665c`, one accent orange `#e87722`. **Forbidden:** teal, navy-and-gold,
   generic dark, glassmorphism, space-scifi templates.
 - **Typography** — Fraunces display, Inter body.
+- **Wording** — "will", never "shall". "S4" (no slash, no space), never "SAP S/4HANA" or "S/4" (Dany, 21 Dec 2026, 15:16 Toronto: "I don't like it when you use shall … We use will"; "I just use S/4 … S and the 4 right after it. No slash" – his edited INT0121 shows S4).
 - **Naming** — `EVEglyphDesign` exactly. Prose `EVEglyph Design`. Short `EgD`.
 - **Landing** — work lands in the repository **and** on a public surface.
 
