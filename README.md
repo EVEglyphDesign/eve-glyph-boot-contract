@@ -1441,5 +1441,6 @@ the harness."
 4. **Look at the render**, not only the check: wrapped labels, single-word lines and tall narrow
    cells are fixed before sharing.
 
-Breach = **C**; recurrence = **P**.- **Wording** — "will", never "shall". "S4" (no slash, no space), never "SAP S/4HANA" or "S/4" (Dany, 21 Dec 2026, 15:16 Toronto: "I don't like it when you use shall … We use will"; "I just use S/4 … S and the 4 right after it. No slash" – his edited INT0121 shows S4).
+Breach = **C**; recurrence = **P**.- **Density** — more bullets, more facts, fewer words. Every sentence carries a fact (Dany, 21 Dec 2026, 17:28 Toronto: "More bullets is better. More facts is better. Less words is better.").
+- **Wording** — "will", never "shall". "S4" (no slash, no space), never "SAP S/4HANA" or "S/4" (Dany, 21 Dec 2026, 15:16 Toronto: "I don't like it when you use shall … We use will"; "I just use S/4 … S and the 4 right after it. No slash" – his edited INT0121 shows S4).
 
